@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: hsl(75, 37%, 55%);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.profile {
+  width: 150px;
+  border-radius: 50%;
+}
+
+.project {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 10px 0;
+  background: #fff;
+}
